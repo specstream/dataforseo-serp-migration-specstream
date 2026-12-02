@@ -1,0 +1,86 @@
+{
+ "version": "0.1.20251110",
+ "time": "0.9412 sec.",
+ "cost": 0.001,
+ "status_code": 20000,
+ "status_message": "Ok.",
+ "tasks_count": 1,
+ "tasks_error": 0,
+ "tasks": [
+  {
+   "id": "req_test",
+   "status_code": 20000,
+   "status_message": "Ok.",
+   "time": "0.9412 sec.",
+   "cost": 0.001,
+   "result_count": 1,
+   "path": [
+    "v3",
+    "serp",
+    "google",
+    "organic",
+    "live",
+    "regular"
+   ],
+   "data": {
+    "api": "serp",
+    "function": "live",
+    "se": "google",
+    "se_type": "organic",
+    "device": "desktop",
+    "os": "windows",
+    "keyword": "best crm for dental clinics",
+    "location_code": 2840,
+    "language_code": "en",
+    "depth": 10
+   },
+   "result": [
+    {
+     "keyword": "best crm for dental clinics",
+     "type": "organic",
+     "se_domain": "google.com",
+     "location_code": 2840,
+     "language_code": "en",
+     "check_url": "https://www.google.com/search?q=best+crm+for+dental+clinics",
+     "datetime": "2026-12-02 08:00:00 +00:00",
+     "spell": null,
+     "refinement_chips": null,
+     "item_types": [
+      "organic"
+     ],
+     "se_results_count": 2,
+     "pages_count": 1,
+     "items_count": 2,
+     "items": [
+      {
+       "type": "organic",
+       "rank_group": 1,
+       "rank_absolute": 1,
+       "page": 1,
+       "domain": "reviews.example",
+       "title": "Best dental CRM software 2026",
+       "description": "We compared 12 tools.",
+       "url": "https://reviews.example/dental-crm",
+       "breadcrumb": "reviews.example"
+      },
+      {
+       "type": "organic",
+       "rank_group": 2,
+       "rank_absolute": 2,
+       "page": 1,
+       "domain": "forum.example",
+       "title": "",
+       "description": "",
+       "url": "https://forum.example/t/9",
+       "breadcrumb": "forum.example"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "specstream": {
+  "request_id": "req_test",
+  "price_usd": 0.001
+ }
+}
